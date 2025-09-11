@@ -4,11 +4,11 @@ EA is based on Darwin's Evolutionary Theory, in which individuals more adapted t
 
 Usually, evolutionary algorithms follow a sequence of procedures:
 
-* 1. Iniciate a random population
-* 2. Evaluate each individual of the population. (The output of the evaluation function is a number value called _fitness_)
-* 3. Rank and select individuals of the population according to their fitness
-* 4. Generate offspring from pairs of selected individuals
-* 5. Repeat from 2 until a stopping condition is achieved
+1. Iniciate a random population
+2. Evaluate each individual of the population. (The output of the evaluation function is a number value called _fitness_)
+3. Rank and select individuals of the population according to their fitness
+4. Generate offspring from pairs of selected individuals
+5. Repeat from 2 until a stopping condition is achieved
 
 GA follows the same idea. Here, the individual is represented by its gene. Here, you can think of an individual’s genes as any possible combination of variables. For example, an individual (player character) can have in their genes a life range (from 1 to 10), an attack damage range (from 4 to 20), a double jump mechanic (false or true), etc.
 
