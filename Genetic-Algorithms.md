@@ -1,4 +1,4 @@
-## Genetic Algorithm summary
+## Brief explanation of Genetic Algorithms
 Genetic Algorithms (GA) are a class of _Evolutionary Algorithms_ (EA).
 EA is based on Darwin's Evolutionary Theory, in which individuals more adapted to their environment have a greater chance of reproducing fertile offspring and passing their genes.
 
